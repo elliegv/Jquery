@@ -28,10 +28,10 @@ $("#btnHide").click(   //aca se logra que el mensaje se oculte
 
         }
     );
-    //
+    //manipula la altura del elemento hasta llegar a 0 (slideUp) y (slideDown)
     $("#btnSlideUp").click(
         function(){
-            $("#targetBox").slideUp(1000)
+            $("#targetBox").slideUp()
         }
     );
     $("#btnSlideDown").click(
