@@ -39,6 +39,7 @@ $("#btnHide").click(   //aca se logra que el mensaje se oculte
             $("#targetBox").slideDown(1000)
         }
     );
+    //efecto toggle(cambia automaticamente entre slide up y slide down)
     $("#btnToggle").click(
         function(){
             $("#targetBox").toggle(1000)
