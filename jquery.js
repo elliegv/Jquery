@@ -28,7 +28,7 @@ $("#btnHide").click(   //aca se logra que el mensaje se oculte
 
         }
     );
-    //manipula la altura del elemento hasta llegar a 0 (slideUp) y (slideDown)
+    //manipula la altura del elemento hasta llegar a 100%(slideUp) y (slideDown)reduce la altura 
     $("#btnSlideUp").click(
         function(){
             $("#targetBox").slideUp()
